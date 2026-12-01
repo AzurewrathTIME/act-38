@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CRUD Usuarios</title>
+  <link rel="stylesheet" href="styless.css">
+</head>
+<body>
+  <header class="header">
+    <img src="mi.png" alt="Logo" class="logo">
+    <h1>Administración de Usuarios</h1>
+    <button id="btn-logout">Cerrar Sesión</button>
+  </header>
+
+  <main class="contenedor">
+    <section class="panel-formulario">
+      <h2 id="titulo-formulario">Registrar usuario</h2>
+
+      <form id="form-alumno" class="formulario">
+        <div class="campo">
+          <label for="nombre">Nombre completo</label>
+          <input type="text" id="nombre" name="nombre" placeholder="Ana López" required>
+        </div>
+
+        <div class="campo">
+          <label for="usuario">Usuario</label>
+          <input type="text" id="usuario" name="usuario" placeholder="ana_lopez" required>
+        </div>
+
+        <div class="campo">
+          <label for="contrasena">Contraseña</label>
+          <input type="password" id="contrasena" name="contrasena" placeholder="******" required>
+        </div>
+
+        <div class="campo">
+          <label for="rol">Rol</label>
+          <input type="text" id="rol" name="rol" placeholder="alumno" required>
+        </div>
+
+        <div class="acciones-formulario">
+          <button type="submit" id="btn-submit">Registrar</button>
+          <button type="button" id="btn-cancelar-edicion" style="display:none;">Cancelar</button>
+        </div>
+      </form>
+
+      <p id="api-resultado" class="api-resultado"></p>
+    </section>
+
+    <section class="panel-tabla">
+      <div class="barra-tabla">
+        <h2>Lista de usuarios</h2>
+        <button type="button" id="btn-actualizar">Actualizar</button>
+      </div>
+
+      <p id="tabla-estado" class="tabla-estado"></p>
+
+      <table class="tabla-alumnos">
+        <thead>
+          <tr>
+            <th>Usuario</th>
+            <th>Nombre</th>
+            <th>Rol</th>
+            <th>Acciones</th>
+          </tr>
+        </thead>
+        <tbody id="cuerpo-tabla"></tbody>
+      </table>
+    </section>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>

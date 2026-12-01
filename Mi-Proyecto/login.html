@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Iniciar Sesión</title>
+  <link rel="stylesheet" href="styless.css">
+</head>
+<body class="login-body">
+  <main class="login-container">
+    <h1>Iniciar Sesión</h1>
+    
+    <form id="form-login" class="formulario" autocomplete="off">
+      <div class="campo">
+        <label for="usuario">Usuario:</label>
+        <input type="text" id="usuario" required>
+      </div>
+
+      <div class="campo">
+        <label for="contrasena">Contraseña:</label>
+        <input type="password" id="contrasena" required>
+      </div>
+
+      <button type="submit" id="btn-login">Iniciar sesión</button>
+    </form>
+
+    <p id="login-mensaje" class="mensaje"></p>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
